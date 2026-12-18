@@ -314,22 +314,22 @@ npm run dev
 
 <tr>
 <td>Uday Vagmode</td>
-<td>Full Stack Developer</td>
+<td>Project Leader</td>
 </tr>
 
 <tr>
 <td>Yerramalli Abhishek</td>
-<td>Team Member</td>
+<td>Java Backend Developer</td>
 </tr>
 
 <tr>
 <td>MD Farhan</td>
-<td>Team Member</td>
+<td>Database Developer</td>
 </tr>
 
 <tr>
 <td>Y Ravi Teja</td>
-<td>Team Member</td>
+<td>Testing & Documentation</td>
 </tr>
 
 </table>
